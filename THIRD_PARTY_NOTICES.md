@@ -10,10 +10,14 @@ Local Course depends on software distributed under separate licenses. Those comp
 
 The release application includes the complete CEF license as `CEF-LICENSE.txt` and the generated Chromium notices as `CEF-CREDITS.html` in its Resources directory. The downloaded development copy is stored under ignored `Vendor/CEF/`.
 
+## FFmpeg and Chromium source information
+
+The direct-download Chromium engine includes FFmpeg under its applicable LGPL and permissive licenses. The matching FFmpeg source archive and source information are available with [release 0.4.5](https://github.com/glpkv/local-course/releases/tag/v0.4.5). See [third-party source information](docs/third-party-sources.md) for the exact CEF, Chromium and FFmpeg revisions. The Mac App Store edition uses system WebKit and does not bundle CEF or FFmpeg.
+
 ## ZIPFoundation
 
 - Project: https://github.com/weichsel/ZIPFoundation
-- Required version: `0.9.19` or later in the `0.x` compatible range
+- Pinned version: `0.9.20` (`22787ffb59de99e5dc1fbfe80b19c97a904ad48d`)
 - License: MIT
 - Copyright: 2017-2025 Thomas Zoechling (https://www.peakstep.com)
 

@@ -97,3 +97,5 @@ binary has a limited personal, noncommercial use permission. Third-party
 licenses and earlier license grants remain unaffected.
 
 For organizational use and other permissions: [hi@gleblapkovsky.com](mailto:hi@gleblapkovsky.com).
+
+Third-party components retain their own licenses. [Notices and source information](THIRD_PARTY_NOTICES.md) cover the embedded Chromium engine and ZIPFoundation.
