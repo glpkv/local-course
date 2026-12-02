@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cmi5 protocol smoke</title>
+  <style>
+    body { margin: 0; padding: 32px; font: 16px system-ui; background: #f5f5f7; color: #18181b; }
+    main { max-width: 860px; margin: auto; }
+    pre { padding: 16px; white-space: pre-wrap; overflow-wrap: anywhere; background: white; border: 1px solid #d4d4d8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>cmi5 smoke course</h1>
+    <pre id="result">Starting...</pre>
+  </main>
+  <script>
+    const output = document.getElementById("result");
+    const params = new URLSearchParams(location.search);
+    const endpoint = params.get("endpoint");
+    const fetchURL = params.get("fetch");
+    const actorText = params.get("actor");
+    const registration = params.get("registration");
+    const activityId = params.get("activityId");
+    const category = "https://w3id.org/xapi/cmi5/context/categories/cmi5";
+    const lines = [];
+
+    function statement(verb, result) {
+      const value = {
+        actor: JSON.parse(actorText),
+        verb: { id: `http://adlnet.gov/expapi/verbs/${verb}` },
+        object: { id: activityId },
+        context: {
+          registration,
+          contextActivities: { category: [{ id: category }] }
+        }
+      };
+      if (result) value.result = result;
+      return value;
+    }
+
+    async function run() {
+      if (!endpoint || !fetchURL || !actorText || !registration || !activityId) {
+        throw new Error("Missing cmi5 launch parameters");
+      }
+      const tokenResponse = await fetch(fetchURL, { method: "POST" });
+      const token = (await tokenResponse.json())["auth-token"];
+      lines.push(`fetch: ${tokenResponse.status}`);
+
+      const headers = {
+        "Authorization": token,
+        "Content-Type": "application/json",
+        "X-Experience-API-Version": "1.0.3"
+      };
+      const stateQuery = new URLSearchParams({
+        activityId,
+        agent: actorText,
+        stateId: "LMS.LaunchData",
+        registration
+      });
+      const launchResponse = await fetch(`${endpoint}activities/state?${stateQuery}`, { headers });
+      const launchData = await launchResponse.json();
+      lines.push(`LaunchData: ${launchResponse.status} / moveOn=${launchData.moveOn}`);
+
+      const statements = [
+        statement("initialized"),
+        statement("completed", { completion: true }),
+        statement("passed", { success: true, score: { scaled: 0.95 } }),
+        statement("terminated")
+      ];
+      for (const value of statements) {
+        const response = await fetch(`${endpoint}statements`, {
+          method: "POST",
+          headers,
+          body: JSON.stringify(value)
+        });
+        lines.push(`${value.verb.id.split("/").pop()}: ${response.status}`);
+        if (!response.ok) lines.push(await response.text());
+      }
+      output.textContent = lines.join("\n");
+    }
+
+    run().catch(error => {
+      output.textContent = `${lines.join("\n")}\nERROR: ${error.stack || error}`;
+    });
+  </script>
+</body>
+</html>

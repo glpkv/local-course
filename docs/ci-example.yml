@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  protocol-tests:
+    name: Protocol smoke tests
+    runs-on: macos-15
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run protocol tests
+        run: ./scripts/test_protocols.sh
+
+  ios-simulator-build:
+    name: iOS Simulator build
+    runs-on: macos-15
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate project
+        run: xcodegen generate
+      - name: Build shared iPhone and iPad target
+        run: >-
+          xcodebuild
+          -project LocalCourse.xcodeproj
+          -scheme LocalCourseiOS
+          -configuration Debug
+          -destination 'generic/platform=iOS Simulator'
+          CODE_SIGNING_ALLOWED=NO
+          build
+
+  macos-source-check:
+    name: macOS source check
+    runs-on: macos-15
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Reject committed release artifacts
+        run: |
+          test -z "$(find . -path ./.git -prune -o \( -name '*.app' -o -name '*.dmg' \) -print -quit)"
+          test ! -d Vendor/CEF
+
+  macos-app-store-build:
+    name: Sandboxed macOS build
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - run: xcodegen generate
+      - name: Build WebKit edition
+        run: >-
+          xcodebuild -project LocalCourse.xcodeproj
+          -scheme LocalCourseAppStore -configuration Release
+          -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO build

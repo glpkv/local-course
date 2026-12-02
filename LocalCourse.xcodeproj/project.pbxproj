@@ -1,0 +1,1025 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		009AB0E09F310594ABD662B4 /* HTTPRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5527A24A0F2932F8CC097D0 /* HTTPRequest.swift */; };
+		014CD09DA4E0DE7D89D89B97 /* EmptySelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD144AB82C58B8777657A0A2 /* EmptySelectionView.swift */; };
+		05E4909A45ADE3424386899B /* RuntimeInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DCDC7A2C14E159E59A5B279 /* RuntimeInspectorView.swift */; };
+		060AA524C85EF52B0957442A /* NotesPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1A8BE0628F5934366B6C3F /* NotesPanelView.swift */; };
+		0EE97C69CF33452FC407CD3A /* AppSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF6FB6844C162C9B6ABB024 /* AppSettingsView.swift */; };
+		0FA3F715DEBAA6EED4036955 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 278393554B9D458028360D93 /* ContentView.swift */; };
+		0FDD873642087042C7A542C6 /* SCORMModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CA24FE2B1D7E3177992C5C3 /* SCORMModels.swift */; };
+		134CBFB48DEC95F353C55894 /* PROJECT-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 83C238336DAE5829ACF6663F /* PROJECT-LICENSE.txt */; };
+		13FBA7BBDB17282A793C64D1 /* AlternativePackageParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ABEC6ABB12ABA79E2EEBBE3 /* AlternativePackageParser.swift */; };
+		1529820E148DF66869D1BEBC /* SCORMBridgeScript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E26BAEE7D67A44539AA1F9A /* SCORMBridgeScript.swift */; };
+		156FB6DC67CE1468D7B68F4C /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 329A9FD0D17B3E782BB96BB0 /* AppPreferences.swift */; };
+		176E3EFB409F1F05CA6345DE /* SCORMBridgeScript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E26BAEE7D67A44539AA1F9A /* SCORMBridgeScript.swift */; };
+		1A819259FA789244BBCD4814 /* CourseNotesController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B40BA1F8A5B3DFCFAD0E1E0A /* CourseNotesController.swift */; };
+		1DDC031FABCF1DF96BA80398 /* LearningProtocolSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ADDCB0815DB69596AD39520 /* LearningProtocolSession.swift */; };
+		1F4A977208AFE32A3790BBD9 /* CourseFolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8248873DE63ED427EDAE4F5C /* CourseFolder.swift */; };
+		219F467F2339F451534F9010 /* CourseSidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EB3F2A5F1C1E0D64952D415 /* CourseSidebarView.swift */; };
+		233E75B181CDA23F46F4C03A /* CourseSidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EB3F2A5F1C1E0D64952D415 /* CourseSidebarView.swift */; };
+		25315C002424A26651D5D4EC /* CoursePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B17EAC8A3F43845319EA7915 /* CoursePlayerView.swift */; };
+		255DD86B7C68478B79761E2F /* CourseLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FC09AB5B7D3D441D4EA9D6 /* CourseLibraryStore.swift */; };
+		267AC81514D5A884E8A02050 /* NotesPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1A8BE0628F5934366B6C3F /* NotesPanelView.swift */; };
+		2B430149A1A7EF0EEB5B5588 /* CourseWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F64EE1532218F5AED94FE07 /* CourseWorkspaceView.swift */; };
+		2B5DF9995D497AA95085D167 /* CoursePreviewSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741C01DAC6CC279790607FDC /* CoursePreviewSurface.swift */; };
+		30E8AB6098559F86BB0836C6 /* CourseNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 533493468938BCDB7C3D965B /* CourseNote.swift */; };
+		375687D9D0144DB53974E967 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D31062601153E0CD5C8D9798 /* PrivacyInfo.xcprivacy */; };
+		43D00B7B77E2BBDF78FCB67E /* LocalCourseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12DE050EA35AAE77976F6494 /* LocalCourseApp.swift */; };
+		47D7A6BB50738780B3C01EF0 /* SCORMModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CA24FE2B1D7E3177992C5C3 /* SCORMModels.swift */; };
+		4A8F4A92DD0AC9DAD7A6C2F9 /* CoursePreviewMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A5FAA742B090E7C3E00D8A /* CoursePreviewMode.swift */; };
+		4C6E87A83DFEBA1F861235D3 /* CourseNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 533493468938BCDB7C3D965B /* CourseNote.swift */; };
+		4DE21861FD2E739E8D1EAEDC /* Coding.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507C7FD786134A54AE99F7E /* Coding.swift */; };
+		555A2E4B1CAF602AA936E87A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5BD82321B1E1767496D9899 /* Assets.xcassets */; };
+		599266C15F63DC6E61C31458 /* LearningProtocolSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ADDCB0815DB69596AD39520 /* LearningProtocolSession.swift */; };
+		59EE240FE599C795FE06D5CC /* RuntimeInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DCDC7A2C14E159E59A5B279 /* RuntimeInspectorView.swift */; };
+		5D260C2391843E36B1FCD849 /* AppSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF6FB6844C162C9B6ABB024 /* AppSettingsView.swift */; };
+		5E2EF8ED4A9C285FC81EC52E /* PROJECT-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 83C238336DAE5829ACF6663F /* PROJECT-LICENSE.txt */; };
+		5F51B6910ACCF6F86E120785 /* CourseWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D7FEAC610A0F082E0C1F554 /* CourseWebView.swift */; };
+		60A656615CA0BDCAAB42EDCD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D31062601153E0CD5C8D9798 /* PrivacyInfo.xcprivacy */; };
+		614E6CDA96152104E6D0BFFE /* LocalCourseError.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC23A8BE0BCE17BC8F0F4451 /* LocalCourseError.swift */; };
+		622E5C93F38E213BB3EEDA42 /* SCORMRuntimeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4CC2B41895068AA04280B93 /* SCORMRuntimeController.swift */; };
+		63735FC42124ECE22AEFF994 /* CourseImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08A0696741B25348811BD539 /* CourseImporter.swift */; };
+		64D23B7F50939D0B7589C1C1 /* CourseStandard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3250A67104A475EF3D9BD6 /* CourseStandard.swift */; };
+		68FAE9F718B96D3CCCF478B9 /* SCORMRuntimeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4CC2B41895068AA04280B93 /* SCORMRuntimeController.swift */; };
+		6ADEC50434A81BE7DB792328 /* CourseWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F64EE1532218F5AED94FE07 /* CourseWorkspaceView.swift */; };
+		6DF63DDB9C335A19494DF4D6 /* CourseNotesController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B40BA1F8A5B3DFCFAD0E1E0A /* CourseNotesController.swift */; };
+		72E628533F6CB798FAE5CAB6 /* ManifestParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE902B9A7D6170F0CF8CFD17 /* ManifestParser.swift */; };
+		7845F040E19F99DBAC12CFDE /* CourseWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D7FEAC610A0F082E0C1F554 /* CourseWebView.swift */; };
+		7958B4F69435C0B63DB1094E /* CoursePreviewMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A5FAA742B090E7C3E00D8A /* CoursePreviewMode.swift */; };
+		797BEFADF23900B157DE66BF /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F2BEC351D8D0AAE7D4CFDEE2 /* Localizable.strings */; };
+		7DDD8AC654A591B53243C615 /* CourseLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FC09AB5B7D3D441D4EA9D6 /* CourseLibraryStore.swift */; };
+		7E4E26F02C11307E15C33658 /* InspectorPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2555167AC2878F1A20CEF605 /* InspectorPanelView.swift */; };
+		7ED848A981E71A2EFDA57564 /* PROJECT-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 83C238336DAE5829ACF6663F /* PROJECT-LICENSE.txt */; };
+		8373F6F27A7269FE235ECC68 /* InspectorPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2555167AC2878F1A20CEF605 /* InspectorPanelView.swift */; };
+		860A8A1A689AFF5B7D48A843 /* CourseStandard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3250A67104A475EF3D9BD6 /* CourseStandard.swift */; };
+		8EFAA8CDF17B3078FC02ECF7 /* AlternativePackageParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ABEC6ABB12ABA79E2EEBBE3 /* AlternativePackageParser.swift */; };
+		8F427E47C397BE470BCEA4A7 /* BrowserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0DBCA8958BD854812D16EB7 /* BrowserProfile.swift */; };
+		8FB16EEF6EF90187755F9B74 /* CourseNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 533493468938BCDB7C3D965B /* CourseNote.swift */; };
+		8FD49A7450C770E7E8683A28 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D31062601153E0CD5C8D9798 /* PrivacyInfo.xcprivacy */; };
+		913C5BCC3EC3FEF40FA4D534 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 790ED0A89DA53A6DCDEB9201 /* ZIPFoundation */; };
+		91B8FA7B288E85422DB7F6BF /* CoursePreviewMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A5FAA742B090E7C3E00D8A /* CoursePreviewMode.swift */; };
+		92D0B618DC9B1A20A8D2D9F9 /* LCChromiumView.mm in Sources */ = {isa = PBXBuildFile; fileRef = 4DAA52C7C1DEA334E1C5DEFB /* LCChromiumView.mm */; };
+		93B4C26AF42F7D40A9650C66 /* CourseFolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8248873DE63ED427EDAE4F5C /* CourseFolder.swift */; };
+		942A7F8F9CDAA925CCDEAF3E /* LocalCourseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12DE050EA35AAE77976F6494 /* LocalCourseApp.swift */; };
+		95F325F7354C1003658956DD /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 329A9FD0D17B3E782BB96BB0 /* AppPreferences.swift */; };
+		969C52435D0F1660BCBAF5E5 /* HTTPRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5527A24A0F2932F8CC097D0 /* HTTPRequest.swift */; };
+		96D8C82BBEB8E08E8F0BCC07 /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = E706D19BCE5E402336525E96 /* Course.swift */; };
+		974EE7A582A6A28D982889CB /* Coding.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507C7FD786134A54AE99F7E /* Coding.swift */; };
+		A0DA4847DE6126AC16CD01F9 /* CourseHTTPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5671A85B592041CCC629B68 /* CourseHTTPServer.swift */; };
+		A442F5536AE79ED736066179 /* THIRD-PARTY-NOTICES.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7236187814F6A4F0C6BD9158 /* THIRD-PARTY-NOTICES.txt */; };
+		A521E7B5FD02F51B92503193 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 0B9128F0E7276BD17585391F /* ZIPFoundation */; };
+		A64A9D718290DE8369C0C0AC /* CourseNotesController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B40BA1F8A5B3DFCFAD0E1E0A /* CourseNotesController.swift */; };
+		A665FC2DFFBB2E2AA132AA81 /* NotesPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1A8BE0628F5934366B6C3F /* NotesPanelView.swift */; };
+		A670B2A0FE125E1E02AB446A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5BD82321B1E1767496D9899 /* Assets.xcassets */; };
+		A79988E9CFFA74945E6AFED6 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F2BEC351D8D0AAE7D4CFDEE2 /* Localizable.strings */; };
+		A8106975E5CFB1F67F56BAA8 /* EmptySelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD144AB82C58B8777657A0A2 /* EmptySelectionView.swift */; };
+		ABAC44C3F695D474B62BC9A9 /* ManifestParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE902B9A7D6170F0CF8CFD17 /* ManifestParser.swift */; };
+		AC3C3B5C451D4FE33B05CC0E /* CourseStandard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3250A67104A475EF3D9BD6 /* CourseStandard.swift */; };
+		AF286ABB37F9672BB0EE1178 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 278393554B9D458028360D93 /* ContentView.swift */; };
+		B0506850C1EF418CEDF9CC03 /* InspectorPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2555167AC2878F1A20CEF605 /* InspectorPanelView.swift */; };
+		B1F725FBBFF98D43501D79CE /* LearningProtocolSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ADDCB0815DB69596AD39520 /* LearningProtocolSession.swift */; };
+		B42753A5D6582B7835D7E484 /* THIRD-PARTY-NOTICES.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7236187814F6A4F0C6BD9158 /* THIRD-PARTY-NOTICES.txt */; };
+		B4FDDFC8CF9481CDD51ACE3A /* CourseHTTPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5671A85B592041CCC629B68 /* CourseHTTPServer.swift */; };
+		B5FDF60A67A571B1A4AEC7B6 /* LocalCourseError.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC23A8BE0BCE17BC8F0F4451 /* LocalCourseError.swift */; };
+		B815BAE14E21935A15369E21 /* CourseWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D7FEAC610A0F082E0C1F554 /* CourseWebView.swift */; };
+		B89FBD8D2DE7605C1993F168 /* AlternativePackageParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ABEC6ABB12ABA79E2EEBBE3 /* AlternativePackageParser.swift */; };
+		B900548925EE33D019418BE0 /* CourseHTTPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5671A85B592041CCC629B68 /* CourseHTTPServer.swift */; };
+		B9343FF03742749022FF873C /* LocalCourseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12DE050EA35AAE77976F6494 /* LocalCourseApp.swift */; };
+		BA14AB2B171CF20EF1259CB7 /* CourseManifestMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4201DE3CB4EC1938663FF79C /* CourseManifestMetadata.swift */; };
+		BA6A458E12C7028B7EE946D3 /* CourseStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 127A0C56E7C97696C303CCF2 /* CourseStorage.swift */; };
+		BC73D5047FBDB1C60DCF8908 /* CourseSidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EB3F2A5F1C1E0D64952D415 /* CourseSidebarView.swift */; };
+		BC9AFACDA229454D44818BC0 /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = E706D19BCE5E402336525E96 /* Course.swift */; };
+		BF764A20FA0694D4E653780A /* BrowserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0DBCA8958BD854812D16EB7 /* BrowserProfile.swift */; };
+		C00C244E6C0EA83999ADFDD4 /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = E706D19BCE5E402336525E96 /* Course.swift */; };
+		C53ED14165919C827FBCD289 /* AppSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF6FB6844C162C9B6ABB024 /* AppSettingsView.swift */; };
+		C6CB38ACD10A9C5D5DA9B2DA /* CourseImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08A0696741B25348811BD539 /* CourseImporter.swift */; };
+		C94048F6C32D02AF8ED2B3E8 /* CoursePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B17EAC8A3F43845319EA7915 /* CoursePlayerView.swift */; };
+		C991C582D482EA2968621A37 /* RuntimeInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DCDC7A2C14E159E59A5B279 /* RuntimeInspectorView.swift */; };
+		CDAF1DB31EB23109DD5F50C1 /* CoursePreviewSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741C01DAC6CC279790607FDC /* CoursePreviewSurface.swift */; };
+		CF92AA644AA76162D64DBA7D /* CourseManifestMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4201DE3CB4EC1938663FF79C /* CourseManifestMetadata.swift */; };
+		D4A63493BF51355876842AD7 /* SCORMModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CA24FE2B1D7E3177992C5C3 /* SCORMModels.swift */; };
+		D4B7CA831D8CF93FCE1C6B21 /* Coding.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507C7FD786134A54AE99F7E /* Coding.swift */; };
+		D4CC8BB7E0B365BD6360F129 /* CourseFolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8248873DE63ED427EDAE4F5C /* CourseFolder.swift */; };
+		D631785626491EF4D6D6A949 /* CoursePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B17EAC8A3F43845319EA7915 /* CoursePlayerView.swift */; };
+		DA04256056BA58FF6CC5B522 /* ManifestParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE902B9A7D6170F0CF8CFD17 /* ManifestParser.swift */; };
+		DA41F051579B09CCB873B2DB /* SCORMBridgeScript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E26BAEE7D67A44539AA1F9A /* SCORMBridgeScript.swift */; };
+		DB0CEA4B1F29F8F2691F8DA8 /* SCORMRuntimeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4CC2B41895068AA04280B93 /* SCORMRuntimeController.swift */; };
+		DCB81E4143BE96350C0BE905 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 278393554B9D458028360D93 /* ContentView.swift */; };
+		E1CBB25BCACC9B7280362AB9 /* CourseImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08A0696741B25348811BD539 /* CourseImporter.swift */; };
+		E28E313741B518C81DC62095 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5BD82321B1E1767496D9899 /* Assets.xcassets */; };
+		E4ECB22565D675004E547DE2 /* LocalCourseError.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC23A8BE0BCE17BC8F0F4451 /* LocalCourseError.swift */; };
+		E5534C1D6BF64DEB6F00D339 /* CourseWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F64EE1532218F5AED94FE07 /* CourseWorkspaceView.swift */; };
+		E5C8CE7E7EC754CC0FC1466A /* THIRD-PARTY-NOTICES.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7236187814F6A4F0C6BD9158 /* THIRD-PARTY-NOTICES.txt */; };
+		E6D723AC146FC3489A3DAF8A /* HTTPRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5527A24A0F2932F8CC097D0 /* HTTPRequest.swift */; };
+		E9BCE61DD315EB9619F29997 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F2BEC351D8D0AAE7D4CFDEE2 /* Localizable.strings */; };
+		EA7589BDC3657C9C6227043A /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 329A9FD0D17B3E782BB96BB0 /* AppPreferences.swift */; };
+		EBF3DCCF05E27D7395D21B5C /* CourseStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 127A0C56E7C97696C303CCF2 /* CourseStorage.swift */; };
+		F4CCDF729D3064DD467B89A8 /* CourseLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FC09AB5B7D3D441D4EA9D6 /* CourseLibraryStore.swift */; };
+		F5663D0BA8D3F605056E6FED /* CourseManifestMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4201DE3CB4EC1938663FF79C /* CourseManifestMetadata.swift */; };
+		F6B5C671737AC16905E78C02 /* EmptySelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD144AB82C58B8777657A0A2 /* EmptySelectionView.swift */; };
+		F804BCA2D7ACC3DA5D43D5C9 /* CoursePreviewSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741C01DAC6CC279790607FDC /* CoursePreviewSurface.swift */; };
+		FA6F20AAD5A0ECAF00B5E927 /* CourseStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 127A0C56E7C97696C303CCF2 /* CourseStorage.swift */; };
+		FD8806887B4FAAFB582833EC /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 5C7A2EF01E7A25CA10BB4115 /* ZIPFoundation */; };
+		FF688BB6BEDDA9E4AE7C868D /* BrowserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0DBCA8958BD854812D16EB7 /* BrowserProfile.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		08A0696741B25348811BD539 /* CourseImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseImporter.swift; sourceTree = "<group>"; };
+		127A0C56E7C97696C303CCF2 /* CourseStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseStorage.swift; sourceTree = "<group>"; };
+		12DE050EA35AAE77976F6494 /* LocalCourseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalCourseApp.swift; sourceTree = "<group>"; };
+		1ADDCB0815DB69596AD39520 /* LearningProtocolSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningProtocolSession.swift; sourceTree = "<group>"; };
+		21092AC291DAA3B4E3ECBC12 /* LocalCourseMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalCourseMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2555167AC2878F1A20CEF605 /* InspectorPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectorPanelView.swift; sourceTree = "<group>"; };
+		278393554B9D458028360D93 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		287AAA0B9C11471CF71EF746 /* LocalCourseAppStore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalCourseAppStore.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BF6FB6844C162C9B6ABB024 /* AppSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsView.swift; sourceTree = "<group>"; };
+		2D7FEAC610A0F082E0C1F554 /* CourseWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseWebView.swift; sourceTree = "<group>"; };
+		329A9FD0D17B3E782BB96BB0 /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+		3C3250A67104A475EF3D9BD6 /* CourseStandard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseStandard.swift; sourceTree = "<group>"; };
+		3C74210A84051FFCD938BB09 /* LCChromiumView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LCChromiumView.h; sourceTree = "<group>"; };
+		3EB3F2A5F1C1E0D64952D415 /* CourseSidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseSidebarView.swift; sourceTree = "<group>"; };
+		4201DE3CB4EC1938663FF79C /* CourseManifestMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseManifestMetadata.swift; sourceTree = "<group>"; };
+		4A1A8BE0628F5934366B6C3F /* NotesPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesPanelView.swift; sourceTree = "<group>"; };
+		4DAA52C7C1DEA334E1C5DEFB /* LCChromiumView.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = LCChromiumView.mm; sourceTree = "<group>"; };
+		533493468938BCDB7C3D965B /* CourseNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseNote.swift; sourceTree = "<group>"; };
+		56FC09AB5B7D3D441D4EA9D6 /* CourseLibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseLibraryStore.swift; sourceTree = "<group>"; };
+		5E26BAEE7D67A44539AA1F9A /* SCORMBridgeScript.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SCORMBridgeScript.swift; sourceTree = "<group>"; };
+		6CA24FE2B1D7E3177992C5C3 /* SCORMModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SCORMModels.swift; sourceTree = "<group>"; };
+		6DCDC7A2C14E159E59A5B279 /* RuntimeInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuntimeInspectorView.swift; sourceTree = "<group>"; };
+		7236187814F6A4F0C6BD9158 /* THIRD-PARTY-NOTICES.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "THIRD-PARTY-NOTICES.txt"; sourceTree = "<group>"; };
+		741C01DAC6CC279790607FDC /* CoursePreviewSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoursePreviewSurface.swift; sourceTree = "<group>"; };
+		7907CBE1C5B7BF8C667C0C39 /* LocalCourse.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LocalCourse.entitlements; sourceTree = "<group>"; };
+		8248873DE63ED427EDAE4F5C /* CourseFolder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseFolder.swift; sourceTree = "<group>"; };
+		83C238336DAE5829ACF6663F /* PROJECT-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "PROJECT-LICENSE.txt"; sourceTree = "<group>"; };
+		84A5FAA742B090E7C3E00D8A /* CoursePreviewMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoursePreviewMode.swift; sourceTree = "<group>"; };
+		8ABEC6ABB12ABA79E2EEBBE3 /* AlternativePackageParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlternativePackageParser.swift; sourceTree = "<group>"; };
+		8F64EE1532218F5AED94FE07 /* CourseWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseWorkspaceView.swift; sourceTree = "<group>"; };
+		A5671A85B592041CCC629B68 /* CourseHTTPServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseHTTPServer.swift; sourceTree = "<group>"; };
+		A5BD82321B1E1767496D9899 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AE902B9A7D6170F0CF8CFD17 /* ManifestParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManifestParser.swift; sourceTree = "<group>"; };
+		B17EAC8A3F43845319EA7915 /* CoursePlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoursePlayerView.swift; sourceTree = "<group>"; };
+		B40BA1F8A5B3DFCFAD0E1E0A /* CourseNotesController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseNotesController.swift; sourceTree = "<group>"; };
+		D0DBCA8958BD854812D16EB7 /* BrowserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserProfile.swift; sourceTree = "<group>"; };
+		D31062601153E0CD5C8D9798 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D5243CF3EF350BA3ECB014EB /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		D5527A24A0F2932F8CC097D0 /* HTTPRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPRequest.swift; sourceTree = "<group>"; };
+		DC23A8BE0BCE17BC8F0F4451 /* LocalCourseError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalCourseError.swift; sourceTree = "<group>"; };
+		DE6D5D4EBAC0BB95E1EE1FA7 /* LocalCourseiOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LocalCourseiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4CC2B41895068AA04280B93 /* SCORMRuntimeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SCORMRuntimeController.swift; sourceTree = "<group>"; };
+		E507C7FD786134A54AE99F7E /* Coding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coding.swift; sourceTree = "<group>"; };
+		E706D19BCE5E402336525E96 /* Course.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Course.swift; sourceTree = "<group>"; };
+		FD144AB82C58B8777657A0A2 /* EmptySelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptySelectionView.swift; sourceTree = "<group>"; };
+		FD8FB4603FFBAC7AE3714E98 /* LocalCourse-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "LocalCourse-Bridging-Header.h"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1CF7F5A7AB0DE93EB9C8986A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				913C5BCC3EC3FEF40FA4D534 /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B49541015F21CCC04CF6FE6C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD8806887B4FAAFB582833EC /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2964D8EB38DD792EEDC31EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A521E7B5FD02F51B92503193 /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		416A4D508DDA6477FAF8BFD9 /* WebView */ = {
+			isa = PBXGroup;
+			children = (
+				2D7FEAC610A0F082E0C1F554 /* CourseWebView.swift */,
+			);
+			path = WebView;
+			sourceTree = "<group>";
+		};
+		6C10A303FC6552C18B236E91 /* LocalCourse */ = {
+			isa = PBXGroup;
+			children = (
+				A5BD82321B1E1767496D9899 /* Assets.xcassets */,
+				12DE050EA35AAE77976F6494 /* LocalCourseApp.swift */,
+				7D7F6581870A8588888B2D5F /* Chromium */,
+				A473DBD2F232FAD2F7910D6F /* Models */,
+				EBC7F77932038A4042466E66 /* Resources */,
+				7443D69230E65604684A37A7 /* Services */,
+				A3145525A1AD40E8C5DDDDC3 /* Views */,
+				416A4D508DDA6477FAF8BFD9 /* WebView */,
+			);
+			path = LocalCourse;
+			sourceTree = "<group>";
+		};
+		7443D69230E65604684A37A7 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8ABEC6ABB12ABA79E2EEBBE3 /* AlternativePackageParser.swift */,
+				E507C7FD786134A54AE99F7E /* Coding.swift */,
+				A5671A85B592041CCC629B68 /* CourseHTTPServer.swift */,
+				08A0696741B25348811BD539 /* CourseImporter.swift */,
+				56FC09AB5B7D3D441D4EA9D6 /* CourseLibraryStore.swift */,
+				B40BA1F8A5B3DFCFAD0E1E0A /* CourseNotesController.swift */,
+				127A0C56E7C97696C303CCF2 /* CourseStorage.swift */,
+				D5527A24A0F2932F8CC097D0 /* HTTPRequest.swift */,
+				1ADDCB0815DB69596AD39520 /* LearningProtocolSession.swift */,
+				DC23A8BE0BCE17BC8F0F4451 /* LocalCourseError.swift */,
+				AE902B9A7D6170F0CF8CFD17 /* ManifestParser.swift */,
+				5E26BAEE7D67A44539AA1F9A /* SCORMBridgeScript.swift */,
+				E4CC2B41895068AA04280B93 /* SCORMRuntimeController.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7D7F6581870A8588888B2D5F /* Chromium */ = {
+			isa = PBXGroup;
+			children = (
+				3C74210A84051FFCD938BB09 /* LCChromiumView.h */,
+				4DAA52C7C1DEA334E1C5DEFB /* LCChromiumView.mm */,
+				FD8FB4603FFBAC7AE3714E98 /* LocalCourse-Bridging-Header.h */,
+				7907CBE1C5B7BF8C667C0C39 /* LocalCourse.entitlements */,
+			);
+			path = Chromium;
+			sourceTree = "<group>";
+		};
+		899CB80E331972C228CD3A40 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				287AAA0B9C11471CF71EF746 /* LocalCourseAppStore.app */,
+				DE6D5D4EBAC0BB95E1EE1FA7 /* LocalCourseiOS.app */,
+				21092AC291DAA3B4E3ECBC12 /* LocalCourseMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		94346E679D433654EEFA12BA = {
+			isa = PBXGroup;
+			children = (
+				6C10A303FC6552C18B236E91 /* LocalCourse */,
+				899CB80E331972C228CD3A40 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A3145525A1AD40E8C5DDDDC3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2BF6FB6844C162C9B6ABB024 /* AppSettingsView.swift */,
+				278393554B9D458028360D93 /* ContentView.swift */,
+				B17EAC8A3F43845319EA7915 /* CoursePlayerView.swift */,
+				741C01DAC6CC279790607FDC /* CoursePreviewSurface.swift */,
+				3EB3F2A5F1C1E0D64952D415 /* CourseSidebarView.swift */,
+				8F64EE1532218F5AED94FE07 /* CourseWorkspaceView.swift */,
+				FD144AB82C58B8777657A0A2 /* EmptySelectionView.swift */,
+				2555167AC2878F1A20CEF605 /* InspectorPanelView.swift */,
+				4A1A8BE0628F5934366B6C3F /* NotesPanelView.swift */,
+				6DCDC7A2C14E159E59A5B279 /* RuntimeInspectorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A473DBD2F232FAD2F7910D6F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				329A9FD0D17B3E782BB96BB0 /* AppPreferences.swift */,
+				D0DBCA8958BD854812D16EB7 /* BrowserProfile.swift */,
+				E706D19BCE5E402336525E96 /* Course.swift */,
+				8248873DE63ED427EDAE4F5C /* CourseFolder.swift */,
+				4201DE3CB4EC1938663FF79C /* CourseManifestMetadata.swift */,
+				533493468938BCDB7C3D965B /* CourseNote.swift */,
+				84A5FAA742B090E7C3E00D8A /* CoursePreviewMode.swift */,
+				3C3250A67104A475EF3D9BD6 /* CourseStandard.swift */,
+				6CA24FE2B1D7E3177992C5C3 /* SCORMModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EBC7F77932038A4042466E66 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D31062601153E0CD5C8D9798 /* PrivacyInfo.xcprivacy */,
+				83C238336DAE5829ACF6663F /* PROJECT-LICENSE.txt */,
+				7236187814F6A4F0C6BD9158 /* THIRD-PARTY-NOTICES.txt */,
+				F2BEC351D8D0AAE7D4CFDEE2 /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1EBECB52C20A43FFE7922312 /* LocalCourseAppStore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 77E4FFE8498F77CBB92135CE /* Build configuration list for PBXNativeTarget "LocalCourseAppStore" */;
+			buildPhases = (
+				ACBAA6FB39F79A68CEB02BFD /* Sources */,
+				22A1E1752348998B977583AF /* Resources */,
+				B49541015F21CCC04CF6FE6C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalCourseAppStore;
+			packageProductDependencies = (
+				5C7A2EF01E7A25CA10BB4115 /* ZIPFoundation */,
+			);
+			productName = LocalCourseAppStore;
+			productReference = 287AAA0B9C11471CF71EF746 /* LocalCourseAppStore.app */;
+			productType = "com.apple.product-type.application";
+		};
+		52934C0B921AB3F936C4A3BD /* LocalCourseMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D822449E537543EF336A1D0 /* Build configuration list for PBXNativeTarget "LocalCourseMac" */;
+			buildPhases = (
+				E083387AE2B58B3F8468D91F /* Sources */,
+				1A12DAE4BB69170BB1CE4145 /* Embed Chromium Engine */,
+				2671449497A1DB885063E64E /* Resources */,
+				C2964D8EB38DD792EEDC31EE /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalCourseMac;
+			packageProductDependencies = (
+				0B9128F0E7276BD17585391F /* ZIPFoundation */,
+			);
+			productName = LocalCourseMac;
+			productReference = 21092AC291DAA3B4E3ECBC12 /* LocalCourseMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E8F901F2F12C5A17AE5C1479 /* LocalCourseiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC3C83CA65D6CF954815E17D /* Build configuration list for PBXNativeTarget "LocalCourseiOS" */;
+			buildPhases = (
+				0EEE35111141205233FDF485 /* Sources */,
+				CFAEF9234CFCB2F9B1DBB7BF /* Resources */,
+				1CF7F5A7AB0DE93EB9C8986A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalCourseiOS;
+			packageProductDependencies = (
+				790ED0A89DA53A6DCDEB9201 /* ZIPFoundation */,
+			);
+			productName = LocalCourseiOS;
+			productReference = DE6D5D4EBAC0BB95E1EE1FA7 /* LocalCourseiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B746CC1B37F6077C28CA3841 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1EBECB52C20A43FFE7922312 = {
+						DevelopmentTeam = PQ468MXMSQ;
+						ProvisioningStyle = Automatic;
+					};
+					52934C0B921AB3F936C4A3BD = {
+						ProvisioningStyle = Automatic;
+					};
+					E8F901F2F12C5A17AE5C1479 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C8A4FBF129A4AE538D453C83 /* Build configuration list for PBXProject "LocalCourse" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 94346E679D433654EEFA12BA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4C65D5DBC8D030B268CD7EEF /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 899CB80E331972C228CD3A40 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1EBECB52C20A43FFE7922312 /* LocalCourseAppStore */,
+				52934C0B921AB3F936C4A3BD /* LocalCourseMac */,
+				E8F901F2F12C5A17AE5C1479 /* LocalCourseiOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		22A1E1752348998B977583AF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A670B2A0FE125E1E02AB446A /* Assets.xcassets in Resources */,
+				E9BCE61DD315EB9619F29997 /* Localizable.strings in Resources */,
+				134CBFB48DEC95F353C55894 /* PROJECT-LICENSE.txt in Resources */,
+				375687D9D0144DB53974E967 /* PrivacyInfo.xcprivacy in Resources */,
+				A442F5536AE79ED736066179 /* THIRD-PARTY-NOTICES.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2671449497A1DB885063E64E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				555A2E4B1CAF602AA936E87A /* Assets.xcassets in Resources */,
+				797BEFADF23900B157DE66BF /* Localizable.strings in Resources */,
+				7ED848A981E71A2EFDA57564 /* PROJECT-LICENSE.txt in Resources */,
+				8FD49A7450C770E7E8683A28 /* PrivacyInfo.xcprivacy in Resources */,
+				B42753A5D6582B7835D7E484 /* THIRD-PARTY-NOTICES.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFAEF9234CFCB2F9B1DBB7BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E28E313741B518C81DC62095 /* Assets.xcassets in Resources */,
+				A79988E9CFFA74945E6AFED6 /* Localizable.strings in Resources */,
+				5E2EF8ED4A9C285FC81EC52E /* PROJECT-LICENSE.txt in Resources */,
+				60A656615CA0BDCAAB42EDCD /* PrivacyInfo.xcprivacy in Resources */,
+				E5C8CE7E7EC754CC0FC1466A /* THIRD-PARTY-NOTICES.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1A12DAE4BB69170BB1CE4145 /* Embed Chromium Engine */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Embed Chromium Engine";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#!/bin/bash\nset -euo pipefail\n\nVENDOR=\"$SRCROOT/Vendor/CEF\"\nSOURCE_FRAMEWORK=\"$VENDOR/Chromium Embedded Framework.framework\"\nAPP_FRAMEWORKS=\"$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Frameworks\"\nAPP_RESOURCES=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH\"\nDEST_FRAMEWORK=\"$APP_FRAMEWORKS/Chromium Embedded Framework.framework\"\nHELPER_SOURCE=\"$SRCROOT/CEFHelper/CEFHelperMain.mm\"\nHELPER_BUILD=\"$DERIVED_FILE_DIR/Local Course Helper\"\n\nif [ ! -f \"$VENDOR/libcef_dll_wrapper.a\" ] || [ ! -d \"$SOURCE_FRAMEWORK\" ]; then\n  echo \"error: CEF is missing. Run scripts/fetch_cef.sh first.\" >&2\n  exit 1\nfi\n\nmkdir -p \"$APP_FRAMEWORKS\"\nrm -f \"$APP_FRAMEWORKS/CEF-LICENSE.txt\" \"$APP_FRAMEWORKS/CEF-CREDITS.html\"\nrm -rf \"$DEST_FRAMEWORK\"\nmkdir -p \"$DEST_FRAMEWORK/Versions/A\"\nditto \"$SOURCE_FRAMEWORK/Chromium Embedded Framework\" \\\n  \"$DEST_FRAMEWORK/Versions/A/Chromium Embedded Framework\"\nditto \"$SOURCE_FRAMEWORK/Libraries\" \"$DEST_FRAMEWORK/Versions/A/Libraries\"\nditto \"$SOURCE_FRAMEWORK/Resources\" \"$DEST_FRAMEWORK/Versions/A/Resources\"\nln -s A \"$DEST_FRAMEWORK/Versions/Current\"\nln -s \"Versions/A/Chromium Embedded Framework\" \\\n  \"$DEST_FRAMEWORK/Chromium Embedded Framework\"\nln -s \"Versions/A/Libraries\" \"$DEST_FRAMEWORK/Libraries\"\nln -s \"Versions/A/Resources\" \"$DEST_FRAMEWORK/Resources\"\n\nxcrun --sdk macosx clang++ \\\n  -std=c++20 \\\n  -fobjc-arc \\\n  -arch arm64 \\\n  -mmacosx-version-min=\"$MACOSX_DEPLOYMENT_TARGET\" \\\n  -I\"$VENDOR\" \\\n  \"$HELPER_SOURCE\" \\\n  \"$VENDOR/libcef_dll_wrapper.a\" \\\n  -lpthread \\\n  -framework AppKit \\\n  -framework Cocoa \\\n  -framework IOSurface \\\n  -o \"$HELPER_BUILD\"\n\nfor helper_kind in base alerts gpu plugin renderer; do\n  case \"$helper_kind\" in\n    base) suffix=\"\"; bundle_suffix=\"\" ;;\n    alerts) suffix=\" (Alerts)\"; bundle_suffix=\".alerts\" ;;\n    gpu) suffix=\" (GPU)\"; bundle_suffix=\".gpu\" ;;\n    plugin) suffix=\" (Plugin)\"; bundle_suffix=\".plugin\" ;;\n    renderer) suffix=\" (Renderer)\"; bundle_suffix=\".renderer\" ;;\n  esac\n  name=\"Local Course Helper${suffix}\"\n  bundle=\"$APP_FRAMEWORKS/$name.app\"\n  executable=\"$bundle/Contents/MacOS/$name\"\n  rm -rf \"$bundle\"\n  mkdir -p \"$bundle/Contents/MacOS\"\n  cp \"$HELPER_BUILD\" \"$executable\"\n  chmod +x \"$executable\"\n\n  cat > \"$bundle/Contents/Info.plist\" <<PLIST\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n  <key>CFBundleDevelopmentRegion</key><string>en</string>\n  <key>CFBundleDisplayName</key><string>$name</string>\n  <key>CFBundleExecutable</key><string>$name</string>\n  <key>CFBundleIdentifier</key><string>app.localcourse.mac.helper${bundle_suffix}</string>\n  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>\n  <key>CFBundleName</key><string>$name</string>\n  <key>CFBundlePackageType</key><string>APPL</string>\n  <key>CFBundleShortVersionString</key><string>${MARKETING_VERSION}</string>\n  <key>CFBundleVersion</key><string>${CURRENT_PROJECT_VERSION}</string>\n  <key>LSEnvironment</key><dict><key>MallocNanoZone</key><string>0</string></dict>\n  <key>LSMinimumSystemVersion</key><string>14.0</string>\n  <key>LSUIElement</key><true/>\n  <key>NSSupportsAutomaticGraphicsSwitching</key><true/>\n</dict>\n</plist>\nPLIST\ndone\n\nmkdir -p \"$APP_RESOURCES\"\ncp \"$VENDOR/LICENSE.txt\" \"$APP_RESOURCES/CEF-LICENSE.txt\"\ncp \"$VENDOR/CREDITS.html\" \"$APP_RESOURCES/CEF-CREDITS.html\"\n\nif [ \"${CODE_SIGNING_ALLOWED:-NO}\" != \"NO\" ] && [ -n \"${EXPANDED_CODE_SIGN_IDENTITY:-}\" ]; then\n  timestamp=\"--timestamp\"\n  if [ \"$EXPANDED_CODE_SIGN_IDENTITY\" = \"-\" ]; then timestamp=\"--timestamp=none\"; fi\n  find \"$DEST_FRAMEWORK/Versions/A/Libraries\" -type f -name '*.dylib' -print0 | while IFS= read -r -d '' library; do\n    codesign --force --sign \"$EXPANDED_CODE_SIGN_IDENTITY\" --options runtime \"$timestamp\" \"$library\"\n  done\n  codesign --force --sign \"$EXPANDED_CODE_SIGN_IDENTITY\" --options runtime \"$timestamp\" \"$DEST_FRAMEWORK\"\n  for helper in \"$APP_FRAMEWORKS\"/Local\\ Course\\ Helper*.app; do\n    codesign --force --sign \"$EXPANDED_CODE_SIGN_IDENTITY\" --options runtime \"$timestamp\" \\\n      --entitlements \"$SRCROOT/LocalCourse/Chromium/LocalCourse.entitlements\" \"$helper\"\n  done\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0EEE35111141205233FDF485 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8EFAA8CDF17B3078FC02ECF7 /* AlternativePackageParser.swift in Sources */,
+				95F325F7354C1003658956DD /* AppPreferences.swift in Sources */,
+				5D260C2391843E36B1FCD849 /* AppSettingsView.swift in Sources */,
+				FF688BB6BEDDA9E4AE7C868D /* BrowserProfile.swift in Sources */,
+				4DE21861FD2E739E8D1EAEDC /* Coding.swift in Sources */,
+				AF286ABB37F9672BB0EE1178 /* ContentView.swift in Sources */,
+				96D8C82BBEB8E08E8F0BCC07 /* Course.swift in Sources */,
+				1F4A977208AFE32A3790BBD9 /* CourseFolder.swift in Sources */,
+				B900548925EE33D019418BE0 /* CourseHTTPServer.swift in Sources */,
+				E1CBB25BCACC9B7280362AB9 /* CourseImporter.swift in Sources */,
+				F4CCDF729D3064DD467B89A8 /* CourseLibraryStore.swift in Sources */,
+				BA14AB2B171CF20EF1259CB7 /* CourseManifestMetadata.swift in Sources */,
+				4C6E87A83DFEBA1F861235D3 /* CourseNote.swift in Sources */,
+				1A819259FA789244BBCD4814 /* CourseNotesController.swift in Sources */,
+				25315C002424A26651D5D4EC /* CoursePlayerView.swift in Sources */,
+				7958B4F69435C0B63DB1094E /* CoursePreviewMode.swift in Sources */,
+				F804BCA2D7ACC3DA5D43D5C9 /* CoursePreviewSurface.swift in Sources */,
+				BC73D5047FBDB1C60DCF8908 /* CourseSidebarView.swift in Sources */,
+				AC3C3B5C451D4FE33B05CC0E /* CourseStandard.swift in Sources */,
+				BA6A458E12C7028B7EE946D3 /* CourseStorage.swift in Sources */,
+				B815BAE14E21935A15369E21 /* CourseWebView.swift in Sources */,
+				6ADEC50434A81BE7DB792328 /* CourseWorkspaceView.swift in Sources */,
+				A8106975E5CFB1F67F56BAA8 /* EmptySelectionView.swift in Sources */,
+				969C52435D0F1660BCBAF5E5 /* HTTPRequest.swift in Sources */,
+				7E4E26F02C11307E15C33658 /* InspectorPanelView.swift in Sources */,
+				1DDC031FABCF1DF96BA80398 /* LearningProtocolSession.swift in Sources */,
+				43D00B7B77E2BBDF78FCB67E /* LocalCourseApp.swift in Sources */,
+				B5FDF60A67A571B1A4AEC7B6 /* LocalCourseError.swift in Sources */,
+				DA04256056BA58FF6CC5B522 /* ManifestParser.swift in Sources */,
+				A665FC2DFFBB2E2AA132AA81 /* NotesPanelView.swift in Sources */,
+				05E4909A45ADE3424386899B /* RuntimeInspectorView.swift in Sources */,
+				DA41F051579B09CCB873B2DB /* SCORMBridgeScript.swift in Sources */,
+				47D7A6BB50738780B3C01EF0 /* SCORMModels.swift in Sources */,
+				DB0CEA4B1F29F8F2691F8DA8 /* SCORMRuntimeController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACBAA6FB39F79A68CEB02BFD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13FBA7BBDB17282A793C64D1 /* AlternativePackageParser.swift in Sources */,
+				EA7589BDC3657C9C6227043A /* AppPreferences.swift in Sources */,
+				C53ED14165919C827FBCD289 /* AppSettingsView.swift in Sources */,
+				BF764A20FA0694D4E653780A /* BrowserProfile.swift in Sources */,
+				D4B7CA831D8CF93FCE1C6B21 /* Coding.swift in Sources */,
+				DCB81E4143BE96350C0BE905 /* ContentView.swift in Sources */,
+				BC9AFACDA229454D44818BC0 /* Course.swift in Sources */,
+				D4CC8BB7E0B365BD6360F129 /* CourseFolder.swift in Sources */,
+				B4FDDFC8CF9481CDD51ACE3A /* CourseHTTPServer.swift in Sources */,
+				63735FC42124ECE22AEFF994 /* CourseImporter.swift in Sources */,
+				255DD86B7C68478B79761E2F /* CourseLibraryStore.swift in Sources */,
+				F5663D0BA8D3F605056E6FED /* CourseManifestMetadata.swift in Sources */,
+				30E8AB6098559F86BB0836C6 /* CourseNote.swift in Sources */,
+				A64A9D718290DE8369C0C0AC /* CourseNotesController.swift in Sources */,
+				C94048F6C32D02AF8ED2B3E8 /* CoursePlayerView.swift in Sources */,
+				91B8FA7B288E85422DB7F6BF /* CoursePreviewMode.swift in Sources */,
+				2B5DF9995D497AA95085D167 /* CoursePreviewSurface.swift in Sources */,
+				233E75B181CDA23F46F4C03A /* CourseSidebarView.swift in Sources */,
+				860A8A1A689AFF5B7D48A843 /* CourseStandard.swift in Sources */,
+				EBF3DCCF05E27D7395D21B5C /* CourseStorage.swift in Sources */,
+				5F51B6910ACCF6F86E120785 /* CourseWebView.swift in Sources */,
+				E5534C1D6BF64DEB6F00D339 /* CourseWorkspaceView.swift in Sources */,
+				014CD09DA4E0DE7D89D89B97 /* EmptySelectionView.swift in Sources */,
+				009AB0E09F310594ABD662B4 /* HTTPRequest.swift in Sources */,
+				B0506850C1EF418CEDF9CC03 /* InspectorPanelView.swift in Sources */,
+				599266C15F63DC6E61C31458 /* LearningProtocolSession.swift in Sources */,
+				B9343FF03742749022FF873C /* LocalCourseApp.swift in Sources */,
+				614E6CDA96152104E6D0BFFE /* LocalCourseError.swift in Sources */,
+				ABAC44C3F695D474B62BC9A9 /* ManifestParser.swift in Sources */,
+				267AC81514D5A884E8A02050 /* NotesPanelView.swift in Sources */,
+				C991C582D482EA2968621A37 /* RuntimeInspectorView.swift in Sources */,
+				1529820E148DF66869D1BEBC /* SCORMBridgeScript.swift in Sources */,
+				0FDD873642087042C7A542C6 /* SCORMModels.swift in Sources */,
+				622E5C93F38E213BB3EEDA42 /* SCORMRuntimeController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E083387AE2B58B3F8468D91F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B89FBD8D2DE7605C1993F168 /* AlternativePackageParser.swift in Sources */,
+				156FB6DC67CE1468D7B68F4C /* AppPreferences.swift in Sources */,
+				0EE97C69CF33452FC407CD3A /* AppSettingsView.swift in Sources */,
+				8F427E47C397BE470BCEA4A7 /* BrowserProfile.swift in Sources */,
+				974EE7A582A6A28D982889CB /* Coding.swift in Sources */,
+				0FA3F715DEBAA6EED4036955 /* ContentView.swift in Sources */,
+				C00C244E6C0EA83999ADFDD4 /* Course.swift in Sources */,
+				93B4C26AF42F7D40A9650C66 /* CourseFolder.swift in Sources */,
+				A0DA4847DE6126AC16CD01F9 /* CourseHTTPServer.swift in Sources */,
+				C6CB38ACD10A9C5D5DA9B2DA /* CourseImporter.swift in Sources */,
+				7DDD8AC654A591B53243C615 /* CourseLibraryStore.swift in Sources */,
+				CF92AA644AA76162D64DBA7D /* CourseManifestMetadata.swift in Sources */,
+				8FB16EEF6EF90187755F9B74 /* CourseNote.swift in Sources */,
+				6DF63DDB9C335A19494DF4D6 /* CourseNotesController.swift in Sources */,
+				D631785626491EF4D6D6A949 /* CoursePlayerView.swift in Sources */,
+				4A8F4A92DD0AC9DAD7A6C2F9 /* CoursePreviewMode.swift in Sources */,
+				CDAF1DB31EB23109DD5F50C1 /* CoursePreviewSurface.swift in Sources */,
+				219F467F2339F451534F9010 /* CourseSidebarView.swift in Sources */,
+				64D23B7F50939D0B7589C1C1 /* CourseStandard.swift in Sources */,
+				FA6F20AAD5A0ECAF00B5E927 /* CourseStorage.swift in Sources */,
+				7845F040E19F99DBAC12CFDE /* CourseWebView.swift in Sources */,
+				2B430149A1A7EF0EEB5B5588 /* CourseWorkspaceView.swift in Sources */,
+				F6B5C671737AC16905E78C02 /* EmptySelectionView.swift in Sources */,
+				E6D723AC146FC3489A3DAF8A /* HTTPRequest.swift in Sources */,
+				8373F6F27A7269FE235ECC68 /* InspectorPanelView.swift in Sources */,
+				92D0B618DC9B1A20A8D2D9F9 /* LCChromiumView.mm in Sources */,
+				B1F725FBBFF98D43501D79CE /* LearningProtocolSession.swift in Sources */,
+				942A7F8F9CDAA925CCDEAF3E /* LocalCourseApp.swift in Sources */,
+				E4ECB22565D675004E547DE2 /* LocalCourseError.swift in Sources */,
+				72E628533F6CB798FAE5CAB6 /* ManifestParser.swift in Sources */,
+				060AA524C85EF52B0957442A /* NotesPanelView.swift in Sources */,
+				59EE240FE599C795FE06D5CC /* RuntimeInspectorView.swift in Sources */,
+				176E3EFB409F1F05CA6345DE /* SCORMBridgeScript.swift in Sources */,
+				D4A63493BF51355876842AD7 /* SCORMModels.swift in Sources */,
+				68FAE9F718B96D3CCCF478B9 /* SCORMRuntimeController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		F2BEC351D8D0AAE7D4CFDEE2 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D5243CF3EF350BA3ECB014EB /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		17CC28A5F966560407AD549F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright (c) 2026 Gleb Lapkovsky. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		1BDFA421692790B324FBEEA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "LocalCourse/Support/Info-iOS.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Local Course";
+				INFOPLIST_KEY_CFBundleName = "Local Course";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationPortraitUpsideDown,
+					UIInterfaceOrientationLandscapeLeft,
+					UIInterfaceOrientationLandscapeRight,
+				);
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationLandscapeLeft,
+					UIInterfaceOrientationLandscapeRight,
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.ios;
+				PRODUCT_NAME = "Local Course";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C41EEAA2679863699A519F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "LocalCourse/Support/Info-iOS.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Local Course";
+				INFOPLIST_KEY_CFBundleName = "Local Course";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationPortraitUpsideDown,
+					UIInterfaceOrientationLandscapeLeft,
+					UIInterfaceOrientationLandscapeRight,
+				);
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationLandscapeLeft,
+					UIInterfaceOrientationLandscapeRight,
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.ios;
+				PRODUCT_NAME = "Local Course";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		358476088D2D065D4B26381F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LocalCourse/Support/AppStore.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 9;
+				DEVELOPMENT_TEAM = PQ468MXMSQ;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "LocalCourse/Support/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.mac;
+				PRODUCT_NAME = "Local Course";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) APPSTORE";
+			};
+			name = Release;
+		};
+		5F3E7F9D8E8BB9D98880B1B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CODE_SIGN_ENTITLEMENTS = LocalCourse/Chromium/LocalCourse.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 9;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = "$(inherited) \"$(SRCROOT)/Vendor/CEF\"";
+				INFOPLIST_FILE = "LocalCourse/Support/Info-macOS.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Local Course";
+				INFOPLIST_KEY_CFBundleName = "Local Course";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.4.5;
+				OTHER_LDFLAGS = "$(inherited) \"$(SRCROOT)/Vendor/CEF/libcef_dll_wrapper.a\" -lpthread -framework AppKit -framework Cocoa -framework IOSurface";
+				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.mac;
+				PRODUCT_NAME = "Local Course";
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "LocalCourse/Chromium/LocalCourse-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		75CFCE03DED508CAC3F5B8BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright (c) 2026 Gleb Lapkovsky. All rights reserved.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		ADFE65ADCF960610F34F27D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LocalCourse/Support/AppStore.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 9;
+				DEVELOPMENT_TEAM = PQ468MXMSQ;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "LocalCourse/Support/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.4.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.mac;
+				PRODUCT_NAME = "Local Course";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) APPSTORE";
+			};
+			name = Debug;
+		};
+		F3F5626D0149394392024A3D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CODE_SIGN_ENTITLEMENTS = LocalCourse/Chromium/LocalCourse.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 9;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = "$(inherited) \"$(SRCROOT)/Vendor/CEF\"";
+				INFOPLIST_FILE = "LocalCourse/Support/Info-macOS.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Local Course";
+				INFOPLIST_KEY_CFBundleName = "Local Course";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.4.5;
+				OTHER_LDFLAGS = "$(inherited) \"$(SRCROOT)/Vendor/CEF/libcef_dll_wrapper.a\" -lpthread -framework AppKit -framework Cocoa -framework IOSurface";
+				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.mac;
+				PRODUCT_NAME = "Local Course";
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "LocalCourse/Chromium/LocalCourse-Bridging-Header.h";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		77E4FFE8498F77CBB92135CE /* Build configuration list for PBXNativeTarget "LocalCourseAppStore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADFE65ADCF960610F34F27D5 /* Debug */,
+				358476088D2D065D4B26381F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9D822449E537543EF336A1D0 /* Build configuration list for PBXNativeTarget "LocalCourseMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F3E7F9D8E8BB9D98880B1B4 /* Debug */,
+				F3F5626D0149394392024A3D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C8A4FBF129A4AE538D453C83 /* Build configuration list for PBXProject "LocalCourse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17CC28A5F966560407AD549F /* Debug */,
+				75CFCE03DED508CAC3F5B8BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EC3C83CA65D6CF954815E17D /* Build configuration list for PBXNativeTarget "LocalCourseiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BDFA421692790B324FBEEA4 /* Debug */,
+				1C41EEAA2679863699A519F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4C65D5DBC8D030B268CD7EEF /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.19;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0B9128F0E7276BD17585391F /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C65D5DBC8D030B268CD7EEF /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+		5C7A2EF01E7A25CA10BB4115 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C65D5DBC8D030B268CD7EEF /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+		790ED0A89DA53A6DCDEB9201 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C65D5DBC8D030B268CD7EEF /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B746CC1B37F6077C28CA3841 /* Project object */;
+}

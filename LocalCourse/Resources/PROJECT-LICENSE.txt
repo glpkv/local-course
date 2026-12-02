@@ -1,0 +1,52 @@
+Local Course License
+
+Copyright (c) 2026 Gleb Lapkovsky. All rights reserved.
+
+1. Scope
+This license applies to the original Local Course source code, application,
+artwork and documentation in this version. It does not replace licenses for
+third-party components or licenses previously granted for earlier versions.
+
+2. Free personal use of official binaries
+An individual may download, install and run an unmodified official binary from
+https://gleblapkovsky.com/projects/local-course/ or the glpkv/local-course
+GitHub Releases page free of charge, solely for personal, noncommercial use.
+This permission does not cover work performed for an employer, client,
+business or other organization, whether paid or unpaid. Organizations and
+individuals acting on their behalf must obtain prior written permission from
+Gleb Lapkovsky or acquire the app through the Mac App Store under its
+applicable terms. No organizational license is implied by a free download.
+
+3. Source code and other uses
+The source is published for reading and review. Except for rights necessarily
+provided by GitHub's applicable terms to view and fork a public repository
+within GitHub, and rights that cannot lawfully be excluded, no permission is
+granted to build, reuse, copy, modify, distribute, sublicense, sell, incorporate
+into another product or create derivative works from the original project
+materials without Gleb Lapkovsky's prior written permission. Public access is
+not an open-source license. Do not remove copyright or license notices.
+
+4. Mac App Store
+Copies acquired through the Mac App Store are governed by Apple's applicable
+Standard Licensed Application End User License Agreement and usage rules,
+unless a separate custom EULA is supplied for that listing. A purchase grants
+use of the application under those terms; it grants no source-code reuse,
+redistribution or resale rights. This repository license does not narrow
+rights granted by the applicable App Store agreement.
+
+5. Third-party software and earlier grants
+Third-party components retain their own licenses; see THIRD_PARTY_NOTICES.md
+and the notices bundled with the application. This license does not revoke
+permissions already granted under licenses accompanying earlier versions.
+
+6. Warranty and liability
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS",
+WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE COPYRIGHT HOLDER
+SHALL NOT BE LIABLE FOR CLAIMS, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+SOFTWARE OR ITS USE. Mandatory consumer rights remain unaffected.
+
+7. Contact
+For organizational use, commercial licensing or any other permission:
+Gleb Lapkovsky — hi@gleblapkovsky.com
+https://gleblapkovsky.com/contact/

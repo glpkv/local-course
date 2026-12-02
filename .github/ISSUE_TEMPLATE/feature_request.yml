@@ -1,0 +1,31 @@
+name: Feature request
+description: Propose a focused improvement for course testing or review
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Problem
+      description: Describe the course testing workflow that is difficult today.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed behavior
+      description: Describe the smallest useful outcome, not only a UI control.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Standards or package examples
+      description: Link to public specifications or legal test fixtures when relevant.
+  - type: dropdown
+    attributes:
+      label: Primary platform
+      options:
+        - All platforms
+        - macOS
+        - iPhone
+        - iPad
+    validations:
+      required: true
