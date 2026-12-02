@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.6 — 2026-12-03
+
+- Standardizes the application on English and removes the language switcher.
+- Ignores legacy language preferences so existing installations use the same English interface.
+- Declares English as the application language and exports review dates in English.
+
 ## 0.4.5 — 2026-12-02
 
 - Includes the 0.4.4 library improvements: alphabetical course ordering, collapsible folders and removal of legacy activity timestamps.

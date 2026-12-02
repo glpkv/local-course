@@ -132,7 +132,7 @@ private extension String {
 extension DateFormatter {
     static var localCourseDateTime: DateFormatter {
         let formatter = DateFormatter()
-        formatter.locale = AppLanguage.current.locale
+        formatter.locale = Locale(identifier: "en_US")
         formatter.dateStyle = .medium
         formatter.timeStyle = .medium
         return formatter

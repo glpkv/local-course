@@ -2,12 +2,7 @@ import SwiftUI
 
 @main
 struct LocalCourseApp: App {
-    @AppStorage(AppLanguage.storageKey) private var languageRawValue = AppLanguage.english.rawValue
     @AppStorage(AppAppearance.storageKey) private var appearanceRawValue = AppAppearance.system.rawValue
-
-    private var language: AppLanguage {
-        AppLanguage(rawValue: languageRawValue) ?? .english
-    }
 
     private var appearance: AppAppearance {
         AppAppearance(rawValue: appearanceRawValue) ?? .system
@@ -23,7 +18,7 @@ struct LocalCourseApp: App {
         .commands {
             CommandGroup(replacing: .appSettings) {
                 SettingsLink {
-                    Text(language == .russian ? "Настройки..." : "Settings...")
+                    Text("Settings...")
                 }
                 .keyboardShortcut(",", modifiers: .command)
             }
@@ -31,7 +26,7 @@ struct LocalCourseApp: App {
 
         Settings {
             AppSettingsView()
-                .environment(\.locale, language.locale)
+                .environment(\.locale, Locale(identifier: "en"))
                 .preferredColorScheme(appearance.colorScheme)
         }
         #else
@@ -43,8 +38,7 @@ struct LocalCourseApp: App {
 
     private var appContent: some View {
         ContentView()
-            .id(languageRawValue)
-            .environment(\.locale, language.locale)
+            .environment(\.locale, Locale(identifier: "en"))
             .preferredColorScheme(appearance.colorScheme)
     }
 }

@@ -1,9 +1,9 @@
 # Third-party source information
 
-[Download the matching FFmpeg source archive](https://github.com/glpkv/local-course/releases/download/v0.4.5/Local-Course-0.4.5-FFmpeg-source.tar.gz).
+[Download the matching FFmpeg source archive](https://github.com/glpkv/local-course/releases/download/v0.4.6/Local-Course-0.4.6-FFmpeg-source.tar.gz).
 
 ```text
-LOCAL COURSE 0.4.5 — THIRD-PARTY SOURCE INFORMATION
+LOCAL COURSE 0.4.6 — THIRD-PARTY SOURCE INFORMATION
 
 This information concerns the Chromium engine in the direct-download edition.
 The Mac App Store edition does not bundle Chromium/CEF or FFmpeg.
@@ -27,7 +27,7 @@ The supplied Chromium/mac/arm64 configuration sets CONFIG_GPL=0 and
 CONFIG_NONFREE=0. These are source configuration facts, not an assertion that
 every generated credits entry is linked into the macOS framework.
 
-Source archive: Local-Course-0.4.5-FFmpeg-source.tar.gz
+Source archive: Local-Course-0.4.6-FFmpeg-source.tar.gz
 SHA-256: 2c1000803b0fae7bf0295a904e3b71a0baecadc90d2d359f83c4b400ed246243
 Original source archive:
 https://chromium.googlesource.com/chromium/third_party/ffmpeg/+archive/ad41607c61898cf7150e0fb20fe4bbabd44922a3.tar.gz

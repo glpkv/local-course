@@ -20,7 +20,7 @@ notes alongside the current slide. No LMS deployment or account is required.
 - Inspects manifests, organizations, launch resources and package metadata.
 - Previews desktop, phone and tablet viewports, including landscape layouts.
 - Saves review notes with course location and exports Markdown reports.
-- Supports English and Russian, with English selected for a fresh install.
+- Uses an English interface and English review-report dates.
 
 This is a diagnostic player, not a certified LMS or LRS. Final compatibility
 must be checked in the destination LMS. See [format support](docs/FORMATS.md).
