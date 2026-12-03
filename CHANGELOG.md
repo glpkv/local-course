@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.7 — 2026-12-03
+
+- Keeps inspector tabs inside the panel using compact native controls and an adaptive menu fallback.
+- Preserves access to all inspector sections when horizontal space is constrained.
+
 ## 0.4.6 — 2026-12-03
 
 - Standardizes the application on English and removes the language switcher.

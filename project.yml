@@ -51,8 +51,8 @@ targets:
         GENERATE_INFOPLIST_FILE: NO
         CODE_SIGN_STYLE: Automatic
         ENABLE_HARDENED_RUNTIME: YES
-        MARKETING_VERSION: 0.4.6
-        CURRENT_PROJECT_VERSION: 10
+        MARKETING_VERSION: 0.4.7
+        CURRENT_PROJECT_VERSION: 11
   LocalCourseiOS:
     type: application
     platform: iOS
@@ -87,8 +87,8 @@ targets:
         TARGETED_DEVICE_FAMILY: 1,2
         SUPPORTS_MACCATALYST: NO
         CODE_SIGN_STYLE: Automatic
-        MARKETING_VERSION: 0.4.6
-        CURRENT_PROJECT_VERSION: 10
+        MARKETING_VERSION: 0.4.7
+        CURRENT_PROJECT_VERSION: 11
 
   LocalCourseAppStore:
     type: application
@@ -114,5 +114,5 @@ targets:
         DEVELOPMENT_TEAM: PQ468MXMSQ
         ENABLE_HARDENED_RUNTIME: YES
         ENABLE_APP_SANDBOX: YES
-        MARKETING_VERSION: 0.4.6
-        CURRENT_PROJECT_VERSION: 10
+        MARKETING_VERSION: 0.4.7
+        CURRENT_PROJECT_VERSION: 11

@@ -704,7 +704,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "LocalCourse/Support/Info-iOS.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Local Course";
@@ -727,7 +727,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.4.6;
+				MARKETING_VERSION = 0.4.7;
 				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.ios;
 				PRODUCT_NAME = "Local Course";
 				SDKROOT = iphoneos;
@@ -742,7 +742,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "LocalCourse/Support/Info-iOS.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Local Course";
@@ -765,7 +765,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.4.6;
+				MARKETING_VERSION = 0.4.7;
 				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.ios;
 				PRODUCT_NAME = "Local Course";
 				SDKROOT = iphoneos;
@@ -781,7 +781,7 @@
 				CODE_SIGN_ENTITLEMENTS = LocalCourse/Support/AppStore.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DEVELOPMENT_TEAM = PQ468MXMSQ;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -792,7 +792,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 0.4.6;
+				MARKETING_VERSION = 0.4.7;
 				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.mac;
 				PRODUCT_NAME = "Local Course";
 				SDKROOT = macosx;
@@ -810,7 +810,7 @@
 				CODE_SIGN_ENTITLEMENTS = LocalCourse/Chromium/LocalCourse.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				HEADER_SEARCH_PATHS = "$(inherited) \"$(SRCROOT)/Vendor/CEF\"";
@@ -824,7 +824,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 0.4.6;
+				MARKETING_VERSION = 0.4.7;
 				OTHER_LDFLAGS = "$(inherited) \"$(SRCROOT)/Vendor/CEF/libcef_dll_wrapper.a\" -lpthread -framework AppKit -framework Cocoa -framework IOSurface";
 				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.mac;
 				PRODUCT_NAME = "Local Course";
@@ -899,7 +899,7 @@
 				CODE_SIGN_ENTITLEMENTS = LocalCourse/Support/AppStore.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DEVELOPMENT_TEAM = PQ468MXMSQ;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -910,7 +910,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 0.4.6;
+				MARKETING_VERSION = 0.4.7;
 				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.mac;
 				PRODUCT_NAME = "Local Course";
 				SDKROOT = macosx;
@@ -928,7 +928,7 @@
 				CODE_SIGN_ENTITLEMENTS = LocalCourse/Chromium/LocalCourse.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				HEADER_SEARCH_PATHS = "$(inherited) \"$(SRCROOT)/Vendor/CEF\"";
@@ -942,7 +942,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 0.4.6;
+				MARKETING_VERSION = 0.4.7;
 				OTHER_LDFLAGS = "$(inherited) \"$(SRCROOT)/Vendor/CEF/libcef_dll_wrapper.a\" -lpthread -framework AppKit -framework Cocoa -framework IOSurface";
 				PRODUCT_BUNDLE_IDENTIFIER = app.localcourse.mac;
 				PRODUCT_NAME = "Local Course";

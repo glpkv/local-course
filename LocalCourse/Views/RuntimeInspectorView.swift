@@ -8,13 +8,17 @@ struct RuntimeInspectorView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            Picker("Данные курса", selection: $selectedView) {
-                ForEach(RuntimeTab.allCases) { tab in
-                    Text(tab.title).tag(tab)
-                }
+            ViewThatFits(in: .horizontal) {
+                runtimePicker
+                    .pickerStyle(.segmented)
+                    .controlSize(.small)
+                    .fixedSize(horizontal: true, vertical: false)
+
+                runtimePicker
+                    .pickerStyle(.menu)
+                    .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .pickerStyle(.segmented)
-            .labelsHidden()
+            .frame(maxWidth: .infinity)
             .padding(12)
 
             Divider()
@@ -34,6 +38,15 @@ struct RuntimeInspectorView: View {
                 }
             }
         }
+    }
+
+    private var runtimePicker: some View {
+        Picker("Данные курса", selection: $selectedView) {
+            ForEach(RuntimeTab.allCases) { tab in
+                Text(tab.title).tag(tab)
+            }
+        }
+        .labelsHidden()
     }
 
     private var summary: some View {
